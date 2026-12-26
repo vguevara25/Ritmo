@@ -1,4 +1,4 @@
-# Ritmo 💃🥁
+# Ritmo 
 
 **A Latin dance game that choreographs itself.** Drop in a song and Ritmo listens to it, finds the beats with a Fourier transform written from scratch, turns them into dance steps, and gives you a dance partner (*Mi Pareja*) that learns how you move.
 
@@ -29,7 +29,7 @@ Self-tests (headless, no window): `./run.sh test`
 
 MP3 isn't supported by Java's built-in audio. Convert to WAV first.
 
-## The math 🧮
+## The math 
 
 ### 1. Fourier analysis → beat detection (`Fft.java`, `BeatDetector.java`)
 - Iterative radix-2 Cooley-Tukey FFT, verified against a naive DFT (error ≈ 1e-13).
